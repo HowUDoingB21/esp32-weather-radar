@@ -1,0 +1,10 @@
+{
+  "temperature": 16.9,
+  "humidity": 64,
+  "rain_probability": 6,
+  "metar_wdir": 150,
+  "metar_wspd": 3,
+  "updated_at": "02:53",
+  "updated_epoch": 1797584012,
+  "anim_count": 1
+}
