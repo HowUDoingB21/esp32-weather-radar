@@ -40,9 +40,9 @@ BASEMAP_REFRESH_DAYS = 30
 
 HEADERS = {
     "User-Agent": (
-        "metar-weather-display/1.0 "
+        "esp32-weather-radar/1.0 "
         "(personal ESP32 weather station; "
-        "github.com/HowUDoingB21/metar-weather-display)"
+        "github.com/HowUDoingB21/esp32-weather-radar)"
     )
 }
 

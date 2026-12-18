@@ -298,7 +298,7 @@ void playAnimation() {
         tft.printf("Motion  %d / %d", i + 1, g_animCount);
 
         snprintf(url, sizeof(url),
-            "https://howudoingb21.github.io/metar-weather-display/anim_%02d.jpg", i);
+            "https://howudoingb21.github.io/esp32-weather-radar/anim_%02d.jpg", i);
         size_t n = downloadToBuffer(url, jpegBuf, sizeof(jpegBuf));
         if (n > 0) TJpgDec.drawJpg(RADAR_X, RADAR_Y, jpegBuf, n);
         delay(300);

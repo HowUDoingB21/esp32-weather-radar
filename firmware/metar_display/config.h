@@ -5,9 +5,9 @@
 #define WIFI_PASSWORD  "YOUR_WIFI_PASSWORD"
 
 // ── Data URLs (GitHub Pages) ──────────────────────────────────────────────────
-#define DATA_URL   "https://howudoingb21.github.io/metar-weather-display/data.json"
-#define RADAR_URL     "https://howudoingb21.github.io/metar-weather-display/radar.jpg"
-#define FORECAST_URL  "https://howudoingb21.github.io/metar-weather-display/forecast.jpg"
+#define DATA_URL   "https://howudoingb21.github.io/esp32-weather-radar/data.json"
+#define RADAR_URL     "https://howudoingb21.github.io/esp32-weather-radar/radar.jpg"
+#define FORECAST_URL  "https://howudoingb21.github.io/esp32-weather-radar/forecast.jpg"
 
 // ── Time ──────────────────────────────────────────────────────────────────────
 #define NTP_OFFSET_SEC  -21600L   // UTC-6 (CST, Mexico City — no DST since 2022)
